@@ -1,5 +1,5 @@
 ## Setup
-Run Alias_Setup.bat
+Run `Alias_Setup`. This will run the Alias_Setup.bat file.
 
 ## Usage
 `alias <yourName> <yourCommand> <yourArguments>`: Adds a new alias for yourCommand with alias name yourName. Does some basic error checking, but it is up to the user to properly format commands and arguments. Will ask you before overwriting already existing aliases. yourName cannot be the name of an existing command. yourCommand _can_ be an existing alias.
