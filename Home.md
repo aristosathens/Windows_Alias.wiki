@@ -18,3 +18,6 @@ Also use this for commands that take special arguments or characters. For exampl
 `alias list`: Display a list of all assigned aliases.
 
 `alias help`: Display help.
+
+## Example
+`alias ls dir /A %*` : Use alias name 'ls' as an alias for the Windows `dir` command. `/A` is an argument to show hidden files. `%*` is an argument which ensure this alias can take arguments and pass it to the underlying command.
