@@ -1,5 +1,3 @@
-Welcome to the Windows_Cmd_Aliases wiki!
-
 ## Setup
 Run Alias_Setup.bat
 
