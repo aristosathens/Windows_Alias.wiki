@@ -7,7 +7,7 @@ Run Alias_Setup.bat
 `alias delete <yourName>`: Removes alias.
 
 `alias special`: Use this tool to add a series of commands to a single alias. Will prompt first for an yourName, then will continuously prompt for commands and arguments. Think of it like creating a batch file.
-Also use this for commands that take special arguments or characters. For example, typing `alias exampleName exampleCommand %CD%` will replace %CD% with the current directory. If instead you want the argument to actually be %CD% (e.g. if you want the command to always take the current directory as an argument) then add it as an argument to a command assigned via `alias special`.
+Also use this for commands that take special arguments or characters. For example, typing `alias exampleName exampleCommand %CD%` will replace %CD% with the current directory. If instead you want the argument to actually be %CD% (e.g. if you want the command to dynamically take the current directory as an argument) then add it as an argument to a command assigned via `alias special`.
 
 `alias list`: Display a list of all assigned aliases.
 
