@@ -14,7 +14,7 @@ Run `Alias_Setup`. This will run the Alias_Setup.bat file.
 
 `alias special`: Use this tool to add a series of commands to a single alias. Will prompt first for an yourAlias, then will continuously prompt for commands and arguments. Also use this for commands that take special arguments or characters.
 
-For example, typing `alias exampleAlias exampleCommand %CD%` will replace %CD% with the current directory. If instead you want the argument to actually be %CD% (e.g. if you want the command to dynamically take the current directory as an argument) then add it as an argument to a command assigned via `alias special`.
+For example, typing `alias exampleAlias exampleCommand %CD%` will statically get the current directory, at time of typing. If instead you want the argument to actually be %CD% (e.g. if you want the command to dynamically take the current directory as an argument) then add it as an argument to a command assigned via `alias special`.
 
 ***
 
